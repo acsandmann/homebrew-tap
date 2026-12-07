@@ -14,15 +14,6 @@ class Rift < Formula
     pkgshare.install "rift.default.toml"
   end
 
-  def post_install
-    # Reload an already registered Rift LaunchAgent after its executable moves.
-    # Leave stopped services stopped; brew services manages its own registration.
-    agent = Pathname.new(File.expand_path("~/Library/LaunchAgents/git.acsandmann.rift.plist"))
-    if agent.file? && Kernel.system("/bin/launchctl", "print", "gui/#{Process.uid}/git.acsandmann.rift", out: File::NULL, err: File::NULL)
-      system opt_bin/"rift", "service", "restart"
-    end
-  end
-
   def caveats
       <<~EOS
         Rift requires Accessibility permissions to control windows.
