@@ -1,9 +1,9 @@
 class Rift < Formula
   desc "Tiling window manager for macOS"
   homepage "https://github.com/acsandmann/rift"
-  url "https://github.com/acsandmann/rift/releases/download/v0.9.0/rift-app-universal-macos-0.9.0.tar.gz"
-  version "0.9.0"
-  sha256 "07c95d7d4fe4de01fc5aea12e34621ec6e0b8a9711c8e0d680cdda4ab748587a"
+  url "https://github.com/acsandmann/rift/releases/download/v0.9.1/rift-app-universal-macos-0.9.1.tar.gz"
+  version "0.9.1"
+  sha256 "e5acf98ba95c8cdbbc582fd3c8fee340da6b8b302c80cac8d52ef55debedfaa2"
   license "Apache-2.0"
   head "https://github.com/acsandmann/rift.git", branch: "main"
 
