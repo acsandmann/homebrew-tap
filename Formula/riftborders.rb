@@ -1,9 +1,9 @@
 class Riftborders < Formula
   desc "Window borders for macOS"
   homepage "https://github.com/acsandmann/riftborders"
-  url "https://github.com/acsandmann/riftborders/releases/download/v0.4.4/riftborders-universal-macos-0.4.4.tar.gz"
-  version "0.4.4"
-  sha256 "ef11e1aaa0bd385845e5d9e933f2457ee4afbc139e7e13f86ae10e71c8257d84"
+  url "https://github.com/acsandmann/riftborders/releases/download/v0.4.5/riftborders-universal-macos-0.4.5.tar.gz"
+  version "0.4.5"
+  sha256 "0f2e5dff08ff1e17a94a709d703cb684a29e52e355c9235657ba6536cca883b7"
   license "AGPL-3.0-only"
   depends_on :macos
 
