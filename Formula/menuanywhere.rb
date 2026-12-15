@@ -1,9 +1,9 @@
 class Menuanywhere < Formula
   desc "the macos menu bar at your fingertips"
   homepage "https://github.com/acsandmann/menuanywhere"
-  url "https://api.github.com/repos/acsandmann/menuanywhere/tarball/1.0.6"
-  sha256 "9a07bf73bc119be19f809a6e85434e3af66572d1a416418958d0a6f3e6927d7b"
-  version "1.0.6"
+  url "https://api.github.com/repos/acsandmann/menuanywhere/tarball/1.1.0"
+  sha256 "3231d31c45446faa24dcd666932d104e0b62ed9558a117b3dedb422ab81d47bb"
+  version "1.1.0"
   license "MIT"
 
   depends_on xcode: ["12.0", :build]
