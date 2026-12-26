@@ -3,7 +3,8 @@ class Rift < Formula
   homepage "https://github.com/acsandmann/rift"
   url "https://github.com/acsandmann/rift/releases/download/v0.9.5/rift-app-universal-macos-0.9.5.tar.gz"
   version "0.9.5"
-  sha256 "98c04c5d5caf9a8c0b8007d49d4353de1d5fdf506fb71bdd4fc49b27139f2b24"
+  sha256 "bec839dbdbb5cc98216ea537126b4ba11b59637594fd93f710e2cc16ea5d0190"
+  revision 1
   license "Apache-2.0"
   head "https://github.com/acsandmann/rift.git", branch: "main"
 
