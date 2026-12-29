@@ -1,11 +1,11 @@
 class Riftborders < Formula
   desc "Window borders for macOS"
   homepage "https://github.com/acsandmann/riftborders"
-  url "https://github.com/acsandmann/riftborders/releases/download/v0.5.0/riftborders-universal-macos-0.5.0.tar.gz"
-  version "0.5.0"
-  sha256 "0ee069c82c61e2b52be3ce79ffdc4ef0ac141ed0086caa8200854b29bcf81bff"
+  url "https://github.com/acsandmann/riftborders/releases/download/v0.5.1/riftborders-universal-macos-0.5.1.tar.gz"
+  version "0.5.1"
+  sha256 "5bba16cf0515494e864ab14e14df6fd12c0c0a8c2ad5cdcf1115c2bc9c02784c"
   license "AGPL-3.0-only"
-  depends_on macos: :sequoia
+  depends_on :macos
 
   def install
     bin.install "riftborders"
